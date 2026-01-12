@@ -1,0 +1,28 @@
+.
+├── DIRECTORY_STRUCTURE.txt
+├── PROJECT_SUMMARY.md
+├── QUICK_REFERENCE.md
+├── README.md
+├── USAGE_GUIDE.md
+├── app
+│   ├── globals.css
+│   ├── layout.tsx
+│   └── page.tsx
+├── components
+│   ├── BusinessForm.tsx
+│   ├── FundingRoundForm.tsx
+│   ├── ResultsDashboard.tsx
+│   └── ShareholderForm.tsx
+├── db
+├── lib
+│   ├── equity-calculator.ts
+│   └── utils.ts
+├── next-env.d.ts
+├── next.config.ts
+├── package-lock.json
+├── package.json
+├── postcss.config.mjs
+├── tailwind.config.ts
+└── tsconfig.json
+
+5 directories, 21 files
